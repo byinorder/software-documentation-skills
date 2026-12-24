@@ -18,7 +18,7 @@ python tools/build_release.py --check
 两个 skill 各自独立。公共写入保护脚本在两个目录中保持一致。新增公开文件时同步检查 `release-files.txt` 和 `.gitignore`。发布脚本只按清单打包，在仓库外指定一个尚不存在的目标：
 
 ```text
-python tools/build_release.py --output ../software-documentation-skills-nc-v1.0.1.zip
+python tools/build_release.py --output ../software-documentation-skills-nc-v1.0.2.zip
 ```
 
 若调整字号、模板、字体或折行规则，另行用排版软件导出 PDF，逐页核对实际正文和视觉效果。

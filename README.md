@@ -1,6 +1,8 @@
 # 软件文档编写与源代码整理工具集
 
-两项 Codex skill 可单独使用，也能配合检查说明书写到的功能在源码中如何实现、选出的代码是否包含关键步骤。
+两项技能适用于支持 [Agent Skills](https://agentskills.io/specification) 的 AI Agent，可单独安装、分别调用，也可配合使用。不同模型在文档写作、代码分析和细节核对上的表现会有差异。
+
+生成 Word、分析源码和核对 PDF 需要能运行 Python 的环境。
 
 ## 软件使用说明书编写
 
@@ -28,4 +30,4 @@
 
 ---
 
-[安装说明](docs/install.md) · [使用示例](docs/usage.md) · [非商业使用许可](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md)
+[安装说明](docs/install.md) · [使用示例](docs/usage.md) · [合作留言 · 公开可见](https://github.com/byinorder/software-documentation-skills/issues/new) · [非商业使用许可](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md)

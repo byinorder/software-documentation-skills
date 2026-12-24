@@ -1,8 +1,17 @@
 # 安装和首次使用
 
-## 只想在 Codex 里使用
+## 在 AI Agent 中安装
 
-1. 下载版本压缩包，解压到单独目录。打开 `skills`，复制所需的完整文件夹。两个目录互相独立，内部的 `references`、`scripts` 和许可文件随目录保留。
+下载并解压仓库。从 `skills` 中选取所需目录，按所用工具的说明导入，保留目录名和内部结构。两个目录都含有独立的 `SKILL.md`、参考资料、脚本和依赖清单，无需同时安装。
+
+- `software-copyright-manual-z`：编写与检查软件使用说明书。
+- `software-copyright-source-material-z`：定位和选取源代码，核对排版与功能覆盖。
+
+支持按名称选择技能的工具，可从技能列表分别调用。需要联合核对时，在同一任务中指定两项技能，提供同一软件版本的源码和说明书。不同工具的安装目录、调用语法和执行权限有所不同。
+
+## 安装示例：Codex
+
+1. 在解压后的 `skills` 中复制所需的完整文件夹。
 2. Windows 按 Win + R，输入 `%USERPROFILE%\.agents\skills`。没有这个目录时在个人目录下依次新建 `.agents` 和 `skills`。macOS 或 Linux 对应 `~/.agents/skills/`。限当前项目使用时放在项目根目录的 `.agents/skills/`，申请源码另存一份干净副本。
 3. 目录结构应为 `.agents/skills/software-copyright-manual-z/SKILL.md`。已有同名安装时，先把旧版备份到所有技能目录之外。避免在 `.codex/skills` 和 `.agents/skills` 重复安装。
 4. 在 Codex 对话框输入 `$` 搜索原名，未显示时重新启动。其他支持 SKILL.md 的工具采用各自的安装路径。
