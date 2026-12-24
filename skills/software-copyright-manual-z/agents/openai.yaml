@@ -1,0 +1,6 @@
+interface:
+  display_name: "software-copyright-manual-z"
+  short_description: "按真实软件形态和证据撰写软著说明书，完成中文润色、图文及交付核对"
+  default_prompt: "使用 $software-copyright-manual-z 根据当前申请版本、实际使用方式和可核对材料完成所需范围的软著说明书工作，适配界面、命令行、接口或程序库，执行内置内容组织、中文编辑及交付核对，遵从用户模板。"
+policy:
+  allow_implicit_invocation: true
