@@ -1,0 +1,2 @@
+-r skills/software-copyright-manual-z/requirements.txt
+-r skills/software-copyright-source-material-z/requirements.txt
